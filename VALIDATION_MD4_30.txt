@@ -1,0 +1,72 @@
+{
+"associations": [
+{
+"message_id": "N4E5E67DA66",
+"factor_id": "EE"
+},
+{
+"message_id": "N4E5E67DA66",
+"factor_id": "CI"
+},
+{
+"message_id": "N7B819A0D69",
+"factor_id": "CI"
+},
+{
+"message_id": "N9DA3BC2F6B",
+"factor_id": "EE"
+},
+{
+"message_id": "N9DA3BC2F6B",
+"factor_id": "CI"
+},
+{
+"message_id": "NBFC5DE516D",
+"factor_id": "CI"
+},
+{
+"message_id": "NC0D6EF626E",
+"factor_id": "EE"
+},
+{
+"message_id": "NE2F8017570",
+"factor_id": "CI"
+},
+{
+"message_id": "N4E5E67DB76",
+"factor_id": "CI"
+},
+{
+"message_id": "N6A7089FD78",
+"factor_id": "CI"
+},
+{
+"message_id": "N7B819A0E79",
+"factor_id": "PA"
+},
+{
+"message_id": "N9DA3BC307B",
+"factor_id": "CI"
+},
+{
+"message_id": "NF309128781",
+"factor_id": "CI"
+},
+{
+"message_id": "N5F6F78ED87",
+"factor_id": "CI"
+},
+{
+"message_id": "N9DA3BC318B",
+"factor_id": "CI"
+},
+{
+"message_id": "NBFC5DE538D",
+"factor_id": "CI"
+},
+{
+"message_id": "NF309128891",
+"factor_id": "EE"
+}
+]
+}
